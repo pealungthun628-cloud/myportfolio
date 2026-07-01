@@ -2,52 +2,151 @@
 <html lang="th">
 <head>
     <meta charset="UTF-8">
-    <title>My Portfolio</title>
+    <title>My Portfolio 🪼</title>
     <style>
         body {
-            background: linear-gradient(to right, #74ebd5, #9face6);
             font-family: Arial, sans-serif;
-            text-align: center;
+            background: #ffffff;
             margin: 0;
             padding: 0;
+            color: #033b4a;
         }
 
-        .card {
-            background: white;
-            width: 350px;
-            margin: 80px auto;
-            padding: 25px;
-            border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        .container {
+            max-width: 700px;
+            margin: 60px auto;
+            padding: 30px;
+            border-radius: 20px;
+            background: #ffffff;
+            border: 3px solid #7fe7ff;
+            box-shadow: 0 0 20px rgba(0,200,255,0.2);
+            text-align: center;
+            position: relative;
         }
 
-        img {
-            width: 120px;
-            height: 120px;
+        /* ลายแมงกะพรุนรอบ ๆ */
+        .container::before {
+            content: "🪼   🪼   🪼   🪼   🪼";
+            position: absolute;
+            top: -30px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            font-size: 24px;
+            opacity: 0.5;
+        }
+
+        .container::after {
+            content: "🪼   🪼   🪼   🪼   🪼";
+            position: absolute;
+            bottom: -30px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            font-size: 24px;
+            opacity: 0.5;
+        }
+
+        .profile img {
+            width: 140px;
+            height: 140px;
             border-radius: 50%;
             object-fit: cover;
-            margin-bottom: 15px;
+            border: 3px solid #7fe7ff;
+            box-shadow: 0 0 15px #7fe7ff;
         }
 
         h1 {
-            font-size: 22px;
-            color: #333;
+            margin-top: 15px;
+            color: #0aaed6;
         }
 
-        p {
-            color: #555;
+        .info p {
+            margin: 6px 0;
             font-size: 16px;
+        }
+
+        .section {
+            margin-top: 25px;
+        }
+
+        .section h3 {
+            color: #0aaed6;
+        }
+
+        .list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .list div {
+            background: #e6faff;
+            padding: 8px 15px;
+            border-radius: 10px;
+            border: 1px solid #7fe7ff;
+        }
+
+        hr {
+            margin: 25px 0;
+            border: 1px solid #7fe7ff;
+        }
+
+        .contact {
+            font-size: 16px;
+        }
+
+        /* hover */
+        .container:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
         }
     </style>
 </head>
 <body>
 
-    <div class="card">
-        <img src="https://via.placeholder.com/150" alt="Profile">
-        <h1>สวัสดีครับ ยินดีต้อนรับสู่พอร์ตของตามพร</h1>
-        <p>ชื่อ-นามสกุล : นางสาวตามพร ลุงทุน</p>
-        <p>ตำแหน่ง : นักศึกษาสาขาเทคโนโลยีสารสนเทศ</p>
+<div class="container">
+
+    <div class="profile">
+        <img src="https://scontent.fcnx1-1.fna.fbcdn.net/v/t39.30808-6/649119364_1652394559526621_6634720410361677106_n.jpg?stp=dst-jpg_tt6&cstp=mx736x736&ctp=s736x736&_nc_cat=110&ccb=1-7&_nc_sid=aa7b47&_nc_ohc=gOjsKKD66n8Q7kNvwFBMsHe&_nc_oc=AdpF9F5PTEqumMcWsQ67AVyqk_0KX1XPoMY4py3zqHrVdCIv9mvmapXx7Yxx1mifz6M&_nc_zt=23&_nc_ht=scontent.fcnx1-1.fna&_nc_gid=PKCi6JBZnPMiG_ECEjSglA&_nc_ss=7b289&oh=00_AQCgBHq8tkgVc7EFezbnKPAPex7g5Vfj2bgNjBW0a09u7Q&oe=6A4A9C77" alt="Profile">
+        <h1>ยินดีต้อนรับสู่พอร์ตของตามพร 🪼</h1>
     </div>
+
+    <div class="info">
+        <p>ชื่อ-นามสกุล : นางสาวตามพร ลุงทุน</p>
+        <p>ชื่อเล่น : แก้มใส</p>
+        <p>ตำแหน่ง : นักศึกษาสาขาเทคโนโลยีสารสนเทศ (IT)</p>
+    </div>
+
+    <div class="section">
+        <h3>💻 โปรแกรมที่ใช้</h3>
+        <div class="list">
+            <div>Photoshop</div>
+            <div>Figma</div>
+            <div>Word</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>💻 ภาษาโปรแกรม</h3>
+        <div class="list">
+            <div>HTML</div>
+            <div>CSS</div>
+            <div>JavaScript</div>
+            <div>PHP</div>
+            <div>SQL</div>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="section contact">
+        <h3>📈 ติดต่อ</h3>
+        <p>Email: pealungthun628@gmail.com</p>
+    </div>
+
+</div>
 
 </body>
 </html>
